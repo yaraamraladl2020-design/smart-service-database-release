@@ -1,0 +1,1 @@
+[{"id":"fault_43ebe9e5bad7176ecea7","code":"SC 828","normalized_code":"sc828","type_id":"other","title":"ROM Checksum Error","summary":"ROM Checksum Error","description":"ROM Checksum Error","causes_text":"A ROM checksum error at power-on occurs.","remedy_text":"1. Replace the controller board.","extra_text":""}]
